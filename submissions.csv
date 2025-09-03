@@ -1,0 +1,9 @@
+text,department,year,timestamp,sentiment,flagged
+It's fun! The campus is amazing in the monsoon and i love making new friends !,Engineering,1st Year,2025-07-29 09:43:13.892798,positive,False
+"The campus has such a vibrant atmosphere — there’s always something happening, from cultural fests to coding marathons!",Computer Science,3rd Year,2025-07-29 09:44:32.069989,positive,False
+"I love the greenery and peaceful vibes. The library is well-stocked, and the Wi-Fi speed is actually amazing!",Arts & Humanities,1st Year,2025-07-29 09:45:05.358568,positive,False
+The admin is super slow and unhelpful. You have to visit 3 different offices just to get a document signed.,Business,3rd Year,2025-07-29 09:46:19.450207,positive,False
+"The Wi-Fi works only during off-hours, and there’s constant power issues in the hostel.",Sciences,2nd Year,2025-07-29 09:46:42.440644,neutral,False
+Classrooms are often overcrowded and the projectors barely work. Sometimes it feels like no one cares,Computer Science,3rd Year,2025-07-29 09:47:14.799494,negative,True
+There’s no mental health support or proper counselling. Students struggling with stress are basically on their own.,Sciences,3rd Year,2025-07-29 09:59:49.985041,negative,False
+shruti is dumbass,Computer Science,1st Year,2025-07-30 08:36:23.072739,negative,True
